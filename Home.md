@@ -1,0 +1,6 @@
+Welcome to the iGenVar wiki!
+
+Berlin Long Read SV Caller
+Starting point
+
+David Heller in the Vingron lab of the MPI-MG and Tim White in the Kehr lab at BIH have both developed an SV caller for long read sequencing data. Instead of competing with each other, we want to join forces and combine the two tools, SVIM and SVIRL, into one better and more versatile tool.
