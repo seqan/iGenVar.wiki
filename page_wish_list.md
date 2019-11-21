@@ -7,8 +7,7 @@ Considers signatures between alignments | yes | yes | yes | yes
 Variant types | Del, Ins, Inv, Dup (like Trans), TDup (Overlapping Reads) | currently only Del, breakends planned | Deletion, Inversion, Tandem Duplication, Duplication, Translocation (Inter-,intra chromosome), Breakends | Ins, breakends (= novel junctions); in later, separate step define also Del, Inv, Dup (wie Trans), TDup (Overlapping Reads)
 Distance metric of two reads | Length and position | Alignment of patches | Length and position | Both - user configurable
 Clustering approach | Hierarchical clustering of length and position | Vertex cover in conflict graph | Clustering based on positions | Both - user configurable
-Consensus computation | no, considered for insertions | yes | Yes but optional (not that effective I guess..)
-https://academic.oup.com/bioinformatics/article/25/9/1118/204548 | yes, but optional
+Consensus computation | no, considered for insertions | yes | Yes but optional (not that effective I guess..) | yes, but optional
 Output sequence in VCF | no | no | yes | yes
 Genotyping | yes | yes | Yes but weak (just based on depth, I have to check this..) | yes
 Language | Python with PySam | C++ with SeqAn2 | C++, SeqAn2 | C++ with SeqAn3
