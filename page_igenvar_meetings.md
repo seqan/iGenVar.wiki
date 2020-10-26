@@ -55,7 +55,23 @@ Gibt es hier bereits Methoden?
 Wo sich die VCF Formate unterscheiden: Info Feld, 
 
 ### ToDo:
-[ ] Big Picture, zwei Jahres Ziel formulieren (Tool, Paper,...)
-[ ] Ein Jahres Ziel formulieren (Protoyp, Paper)
-[ ] 3 Monate Ziel formulieren
-[ ] Meeting für nächste Woche organisieren: Ziele Knut vorstellen
+- [ ] Big Picture, zwei Jahres Ziel formulieren (Tool, Paper,...)
+- [ ] Ein Jahres Ziel formulieren (Protoyp, Paper)
+- [ ] 3 Monate Ziel formulieren
+- [ ] Meeting für nächste Woche organisieren: Ziele Knut vorstellen
+- [ ] Den Ablauf der Mediziner, ihre Wünsche, Problematiken abklären: Manuel Holtgrewe, Birte Kehr (SVirl)
+
+### Ziel
+#### Big Picture
+Fragestellung der Mediziner (Mundlos Gruppe):
+Wir haben einen Patienten mit einer bestimmten genetischen Veränderung, die zB eine Krankheit oder eine Behinderung auslöst und wir suchen die SNPs, Indels & SVs, die diese hervorbringen.
+
+Ablauf:
+1. Wir suchen diese mit günstigen short Reads (Illumina) -> Tool: ???
+2. Filtern allgemein bekannte genetische Variationen heraus und übrig bleiben die eventuellen interessanten Variationen -> Tool: VarFish
+3. Falls uns das Ergebnis nicht genügend Informationen liefert, produzieren wir long reads (PacBio) und schicken diese zur Analyse ans MPI -> Manuel Holtgrewe???
+
+Bekannte Probleme: VCF Formate sind nicht einheitlich, je nach Problematik müssen unterschiedliche Folgetools verwendet werden.
+
+Unser Ziel:
+Wir wollen ein Tool (iGenVar) erschaffen, dass Medizinern (zb aus der Mundlos Gruppe) die Arbeit erleichtert, indem es den oben beschriebenen Workflow vereinigt.
