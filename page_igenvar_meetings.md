@@ -38,8 +38,8 @@ short / long Reads -> adjacencies list -> cluster (-> sViper) -> call -> VCF
 #### Methods to create the adjacencies list
 * BAM record
     * CIGAR
-* read depth
-* read-pairs
+* read depth: particularly high read depth -> duplication, low -> deletion
+* read-pairs: Illumina paired-end reads (lenght between pairs)
 * split read
 * assembly
 
@@ -55,7 +55,7 @@ Gibt es hier bereits Methoden?
 Wo sich die VCF Formate unterscheiden: Info Feld, 
 
 ### ToDo:
-* Big Picture, zwei Jahres Ziel formulieren (Tool, Paper,...)
-* Ein Jahres Ziel formulieren (Protoyp, Paper)
-* 3 Monate Ziel formulieren
-* Meeting für nächste Woche organisieren: Ziele Knut vorstellen
+[ ] Big Picture, zwei Jahres Ziel formulieren (Tool, Paper,...)
+[ ] Ein Jahres Ziel formulieren (Protoyp, Paper)
+[ ] 3 Monate Ziel formulieren
+[ ] Meeting für nächste Woche organisieren: Ziele Knut vorstellen
