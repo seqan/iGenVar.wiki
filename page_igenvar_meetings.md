@@ -9,7 +9,7 @@ Großes Meeting mit
 
 * Dr. Verena Heinrich (Postdoc; Abt. Bioinformatik; Vingron Lab)
 * Robert Schöpflin (FG Entwicklung & Krankheit; Mundlos Lab)
-* David Heller (David Heller; Doktorand; Abt. Bioinformatik; IMPRS-BAC; Vingron Lab) - VC
+* David Heller (Doktorand; Abt. Bioinformatik; IMPRS-BAC; Vingron Lab) - VC
 * Hossein Moeinzadeh (PhD student; Dept. of Computational Molecular Biology; Vingron lab) - VC
 * Vera (Wetlab)
 * Dr. Malte Spielmann (Gruppenleiter; FG Entwicklung & Krankheit; Spielmann Lab) – Mediziner
