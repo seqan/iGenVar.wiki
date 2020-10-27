@@ -7,27 +7,33 @@ Großes Meeting mit
 * Knut Reinert
 * Stefan Mundlos
 
-* Dr. Verena Heinrich (Postdoc; Abt. Bioinformatik; Vingron Lab)
-* Robert Schöpflin (FG Entwicklung & Krankheit; Mundlos Lab)
+* Verena Heinrich (Postdoc; Abt. Bioinformatik; Vingron Lab)
+* Robert Schöpflin (Postdoc; FG Entwicklung & Krankheit; Mundlos/Vingron Lab)
 * David Heller (Doktorand; Abt. Bioinformatik; IMPRS-BAC; Vingron Lab) - VC
-* Hossein Moeinzadeh (PhD student; Dept. of Computational Molecular Biology; Vingron lab) - VC
+* Hossein Moeinzadeh (Postdoc; Abt. Bioinformatik; Vingron lab) - VC
 * Vera (Wetlab)
 * Dr. Malte Spielmann (Gruppenleiter; FG Entwicklung & Krankheit; Spielmann Lab) – Mediziner
-* Guiseppes
+* Guiseppe Gallone
 * Lydia Buntrock
 
 
 ## 26.10.2020
 
-Zielgruppe: Mundlos Gruppe (Domäne) Was bracuht ihr? Was läuft gut, was läuft momentan nicht gut?
-* VarFish: knowlege filter
-* PacBio -> samples fehlender Varianten
+Zielgruppe: Mundlos-Gruppe (Domäne)
+Fragen: Was braucht ihr? Was läuft gut? was läuft momentan nicht gut?
+
+Aktuelles Vorgehen:
+* Preiswerte Technologien wie ArrayCGH und Illumina auf allen Samples
+* Variant Calling durch Core Facility (Manuel Holtgrewe)
+* Filtering durch Core Facility (z.B. VarFish, knowledge filter)
+* PacBio-Sequenzierung bei ungelösten Fällen
 
 Story:
 
-unterschiedl. sequencen -> unterschiedl. Tools -> unterschiedl. Analysen -> unterschiedl. Aufwand
-
-unterschiedl. sequencen -> keine / wenig geteilte Infos
+Unterschiedliche Sequenziertechnologien
+-> Unterschiedliche Tools zum Variant Calling
+->-> Großer Aufwand für Variant Calling, Merging und Filtering
+-> keine / wenig geteilte Informationen zwischen Technologien/Variant Calling Tools
 
 Mehr zum Workflow: [[short and long term aims|page_aims]]
 
