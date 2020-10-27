@@ -23,11 +23,18 @@ Zielgruppe: Mundlos Gruppe (Domäne) Was bracuht ihr? Was läuft gut, was läuft
 * VarFish: knowlege filter
 * PacBio -> samples fehlender Varianten
 
-Story: unterschiedl. sequencen -> unterschiedl. Tools -> unterschiedl. Analysen -> unterschiedl. Aufwand
+Story:
 
-                              |-> keine / wenig geteilte Infos
+unterschiedl. sequencen -> unterschiedl. Tools -> unterschiedl. Analysen -> unterschiedl. Aufwand
+
+unterschiedl. sequencen -> keine / wenig geteilte Infos
 
 Mehr zum Workflow: [[short and long term aims|page_aims]]
+
+- Das tool SVim, entwickelt von David, verfolgt den Ansatz jede durch verschiedene Methoden* gefundene mögliche SV zu analysieren und einer Sorte (DEL, INS, ...) zuzuordnen und diese danach zu clustern.
+Im Gegensatz dazu richten sich iGenVar, SVirl und Vaquita nach dem Ansatz, verschiedene mögliche SVs durch verschiedener Methoden* als Breakendpaare zu sammeln und diese `novel anjacencies` diese zu clustern und erst dann zu interpretieren.
+- Illumina Reads eignen sich gut für sehr kurze Indels/SVs als auch für besonders lange. PacBio lon reads verwendet man vor allem für den Längenbereich dazwischen.
+*)CIGAR string, read depth, read-pairs, split read, assembly
 
 ### ToDo:
 - [ ] Big Picture, zwei Jahres Ziel formulieren (Tool, Paper,...)
