@@ -27,7 +27,7 @@ Story: unterschiedl. sequencen -> unterschiedl. Tools -> unterschiedl. Analysen 
 
                               |-> keine / wenig geteilte Infos
 
-Mehr zum Workflow: page_aims
+Mehr zum Workflow: [[short and long term aims|page_aims]]
 
 ### ToDo:
 - [ ] Big Picture, zwei Jahres Ziel formulieren (Tool, Paper,...)
