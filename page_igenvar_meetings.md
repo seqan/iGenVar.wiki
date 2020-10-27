@@ -59,7 +59,7 @@ Wo sich die VCF Formate unterscheiden: Info Feld,
 - [ ] Ein Jahres Ziel formulieren (Protoyp, Paper)
 - [ ] 3 Monate Ziel formulieren
 - [ ] Meeting für nächste Woche organisieren: Ziele Knut vorstellen
-- [ ] Den Ablauf der Mediziner, ihre Wünsche, Problematiken abklären: Manuel Holtgrewe, Birte Kehr (SVirl)
+- [ ] Den Ablauf der Mediziner, ihre Wünsche, Problematiken abklären: Manuel Holtgrewe, Birte Kehr (SVirl), ...
 
 ### Ziel
 #### Big Picture
@@ -75,3 +75,15 @@ Bekannte Probleme: VCF Formate sind nicht einheitlich, je nach Problematik müss
 
 Unser Ziel:
 Wir wollen ein Tool (iGenVar) erschaffen, dass Medizinern (zb aus der Mundlos Gruppe) die Arbeit erleichtert, indem es den oben beschriebenen Workflow vereinigt.
+
+#### Jahres Ziel
+Wir wollen einen Prototypen für das obengenante Tool erschaffen und dies in einem Paper vorstellen und veröffentlichen.
+ToDo: Was genau, soll dieser Prototyp können?
+
+#### 3 Monate Ziel
+Unser iGenVar Tool soll einen kompletten Schnitt von Input zu Output bilden. Hierfür genügen die einfachsten Methoden:
+- [x] Keine Inputdaten Unterscheidung
+- [x] Methoden: CIGAR String analyse & SA tag
+- [ ] Cluster: Finde eine einfache Methode um die gefundenen novel adjacencies zu clustern
+- [x] Call: only deletions
+- [ ] Output: schreibe ein VCF file (ohne exacte Formatierung) aber bereite damit das einführen eines VCF formatters aus SeqAn3 vor.
