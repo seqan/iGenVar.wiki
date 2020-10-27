@@ -24,3 +24,31 @@ Unser iGenVar Tool soll einen kompletten Schnitt von Input zu Output bilden. Hie
 - [ ] Cluster: Finde eine einfache Methode um die gefundenen novel adjacencies zu clustern
 - [x] Call: only deletions
 - [ ] Output: schreibe ein VCF file (ohne exacte Formatierung) aber bereite damit das einführen eines VCF formatters aus SeqAn3 vor.
+
+
+----
+# geplanter Workflow von iGenVar
+short / long Reads -> adjacencies list -> cluster (-> sViper) -> call -> VCF
+
+## Input
+* short / long Reads (BAM)
+* BAI für (Genotyping,) Hyplotyper, SViper
+
+## Methods to create the adjacencies list
+* BAM record
+    * CIGAR
+* read depth: particularly high read depth -> duplication, low -> deletion
+* read-pairs: Illumina paired-end reads (lenght between pairs)
+* split read
+* assembly
+
+## Cluster
+Gibt es hier bereits Methoden?
+
+## Call
+* Deletions (Prototype)
+* Insertions
+* ...
+
+## VCF
+Wo sich die VCF Formate unterscheiden: Info Feld, 
