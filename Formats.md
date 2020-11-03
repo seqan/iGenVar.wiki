@@ -39,3 +39,6 @@ HGVS vs BED vs GVF vs VCF Format example: https://www.ncbi.nlm.nih.gov/variation
 - GFF: https://www.ensembl.org/info/website/upload/gff.html
 - GFF2: http://gmod.org/wiki/GFF2
 - GFF3: http://gmod.org/wiki/GFF3 https://en.wikipedia.org/wiki/General_feature_format
+
+## Desired format conversions
+VCF to GFF: http://seqanswers.com/forums/showthread.php?t=9796&highlight=gff+vcf%3C/a
