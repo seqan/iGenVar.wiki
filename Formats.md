@@ -1,32 +1,41 @@
 # Annotation I/O
 
-|                      |VCF & BCF|    GFF    |   GFF2 & GTF*    |    GFF3      |
-|----------------------|---------|-----------|------------------|--------------|
-|Specific Header       | x       | no header | no header        |              |
-|CHROM                 | x       | seqname   |Reference sequence|              |
-|source                |         |           | x                | x            |
-|method                |         |           | x                | type         |
-|POS                   | x       |start & end| start & end      | start & end  |
-|ID                    | x       |           |                  | seqid        |
-|ALT                   | x       |           |                  |              |
-|QUAL                  | x       | score     | score            | score        |
-|strand                |         | x         | x                | x            |
-|frame                 |         | x         | phase            | phase        |
-|group                 |         |           | x                |              |
-|FILTER                | x       |           |                  |              |
-|INFO****              | x       | attribute |                  |attributes****|
-|FORMAT***** (optional)| x       |           |                  |              |
-|SAMPLES (optional)    | x       |           |                  |              |
+|                        |VCF & BCF|    GFF    |   GFF2 & GTF*    |    GFF3      |       BED       |
+|------------------------|---------|-----------|------------------|--------------|-----------------|
+|Specific Header / Metainformation| x | no header | no header     |              | No header       |
+|Header line             | x       |           |                  |              | no              |
+|CHROM                   | x       | seqname   |Reference sequence|              | x               |
+|feature***              |         |           |                  |              | Name (optional) |
+|source                  |         |           | x                | x            |                 |
+|method                  |         |           | x                | type         |                 |
+|POS                     | x       |start & end| start & end      | start & end  | start & end     |
+|thickStart              |         |           |                  |              | x (optional)    |
+|thickEnd                |         |           |                  |              | x (optional)    |
+|itemRgb                 |         |           |                  |              | x (optional)    |
+|blockCount              |         |           |                  |              | x (optional)    |
+|blockSizes              |         |           |                  |              | x (optional)    |
+|blockStarts             |         |           |                  |              | x (optional)    |
+|ID                      | x       |           |                  | seqid        |                 |
+|ALT                     | x       |           |                  |              |                 |
+|QUAL                    | x       | score     | score            | score        | score (optional)|
+|strand                  |         | x         | x                | x            | x (optional)    |
+|frame                   |         | x         | phase            | phase        |                 |
+|group                   |         |           | x                |              |                 |
+|FILTER                  | x       |           |                  |              |                 |
+|INFO****                | x       | attribute |                  |attributes**** *|                 |
+|FORMAT**** ** (optional)| x       |           |                  |              |                 |
+|SAMPLES (optional)      | x       |           |                  |              |                 |
 
 *The GTF is identical to GFF version 2. 
 
-**Gene, Variation, Similarity
+***Gene, Variation, Similarity
 
-***INFO: Arbitrary keys are permitted, although some sub-fields are reserved (albeit optional).
+****INFO: Arbitrary keys are permitted, although some sub-fields are reserved (albeit optional).
 
-****attributes: ID, Name, Alias, Parent, Target, Gap, Derives_from, Note, Dbxref, Ontology_term
+**** *attributes: ID, Name, Alias, Parent, Target, Gap, Derives_from, Note, Dbxref, Ontology_term
 
-*****FORMAT Tags: AD, ADF, ADR, DP, EC, FT, GL, GP , GQ, GT, HQ, MQ, PL, PQ, PS
+**** **FORMAT Tags: AD, ADF, ADR, DP, EC, FT, GL, GP , GQ, GT, HQ, MQ, PL, PQ, PS
+
 
 ## Input / Output:
 ### Formats: 
