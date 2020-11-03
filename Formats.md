@@ -34,6 +34,8 @@ VCF (Variant Call Format), BCF, GFF (General Feature Format), GFF2 (deprecated),
 
 HGVS vs BED vs GVF vs VCF Format example: https://www.ncbi.nlm.nih.gov/variation/tools/reporter/docs/examples#section-1.2.3
 
+Format [Overview](http://software.broadinstitute.org/software/igv/?q=book/export/html/16)
+
 ## Format specification:
 - VCF & BCF: https://samtools.github.io/hts-specs/VCFv4.3.pdf https://en.wikipedia.org/wiki/Variant_Call_Format
 - GFF: https://www.ensembl.org/info/website/upload/gff.html
@@ -42,3 +44,4 @@ HGVS vs BED vs GVF vs VCF Format example: https://www.ncbi.nlm.nih.gov/variation
 
 ## Desired format conversions
 VCF to GFF: http://seqanswers.com/forums/showthread.php?t=9796&highlight=gff+vcf%3C/a
+
