@@ -13,4 +13,4 @@ David Heller in the Vingron lab of the MPI-MG and Tim White in the Kehr lab at B
 
  * [[Used annotation formats|page_formats]]
 
- * [[Coding Guide|page_coding_guide]]
+ * [[Coding Guide|Coding Guide]]
