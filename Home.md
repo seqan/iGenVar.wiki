@@ -5,12 +5,12 @@ Starting point
 
 David Heller in the Vingron lab of the MPI-MG and Tim White in the Kehr lab at BIH have both developed an SV caller for long read sequencing data. Instead of competing with each other, we want to join forces and combine the two tools, SVIM and SVIRL, into one better and more versatile tool.
 
- * [[wish list|page_wish_list]]
+ * [[wish list|Wish List]]
 
- * [[iGenVar Meetings - Summary / memory log|page_igenvar_meetings]]
+ * [[iGenVar Meetings - Summary / memory log|IGenVar Meetings]]
 
- * [[short and long term aims|page_aims]]
+ * [[short and long term aims|Aims]]
 
- * [[Used annotation formats|page_formats]]
+ * [[Used annotation formats|Formats]]
 
  * [[Coding Guide|Coding Guide]]
