@@ -5,3 +5,6 @@
 Describe the implementation alternatives / issues and decisions in the implementation: that’s for yourself and other maintainers, even someone reviewing the design as input to some next-gen system years hence. -> `.cpp` files.
 
 This is a much discussed problem. You can read more about it [here (exceptionshub)](https://exceptionshub.com/c-where-to-write-the-code-documentation-in-cpp-or-in-hpp-files.html) and [here (stackoverflow)](https://stackoverflow.com/questions/355619/where-to-put-the-doxygen-comment-blocks-for-an-internal-library-in-h-or-in-cpp).
+
+# Doxygen Commands
+https://www.doxygen.nl/manual/commands.html
