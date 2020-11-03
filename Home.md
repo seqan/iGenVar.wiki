@@ -12,3 +12,5 @@ David Heller in the Vingron lab of the MPI-MG and Tim White in the Kehr lab at B
  * [[short and long term aims|page_aims]]
 
  * [[Used annotation formats|page_formats]]
+
+ * [[Coding Guide|page_coding_guide]]
