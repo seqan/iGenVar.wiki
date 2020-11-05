@@ -57,9 +57,9 @@ Im Gegensatz dazu richten sich iGenVar, SVirl und Vaquita nach dem Ansatz, versc
 ## 5.11.2020
 Absprache / Festsetung der ausformulierten [[Ziele|Aims]].
 
-Für eine genauere Übersicht, wollen wir den Workflow mit allen möglichen MEthoden etc als Diagramm darstellen
+Für eine genauere Übersicht, wollen wir den Workflow mit allen möglichen Methoden etc als Diagramm darstellen.
 
-Wir wollen die einzelnen Bausteine des Workflows möglichst so zusammenbasteln, dass man sie auch wie Bausteine ersetzen kann. Somit können wir auch verschiedene Methoden ausprobieren. Außerdem wollen wir damit versuchen bereits vorhandene Methoden mit möglichst wenig Aufand übernehmen zu können (zb von [Vaquita](https://github.com/seqan/vaquita), [Vaquita-LR](https://github.com/joshuak94/vaquita-LR)) und  [SViper](https://github.com/smehringer/SViper)).
+Wir wollen die einzelnen Bausteine des Workflows möglichst so zusammenbasteln, dass man sie auch wie Bausteine ersetzen kann. Somit können wir auch verschiedene Methoden ausprobieren. Außerdem wollen wir damit versuchen bereits vorhandene Methoden mit möglichst wenig Aufand übernehmen zu können (zb von [Vaquita](https://github.com/seqan/vaquita), [Vaquita-LR](https://github.com/joshuak94/vaquita-LR) und  [SViper](https://github.com/smehringer/SViper)).
 
 Zum Thema Formate:
 - für uns ist ersteinmal nur VCF als Format interessant. 
@@ -70,5 +70,3 @@ Zum Thema Formate:
 - [ ] Fragen für diese Meetings vorbereiten
 - [ ] Das Clustering von Vaquita nachlesen und vergleichen.
 - [ ] Workflow grafisch darstellen, zb mit draw io
-
-- [ ] 
