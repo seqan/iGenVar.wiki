@@ -1,10 +1,10 @@
-- Wie läuft es momentan ab?
-- Wer sind die Kunden?
-- Ab wann kommt das MPI ins Spiel?
-- Welche Tools werden an der Charite und welche am MPI eingesetzt?
-- Was läuft gerade nicht gut?
-- Was klappt sehr gut?
-- Welche SVs findet ihr besonders gut und welche wahrscheinlich gar nicht?
-
-- Wie sehen eure Input Daten aus? Wie hoch ist die Coverage der short und der eventuellen long reads?
-- Welche Dateiformate benutzt ihr / wollt ihr haben? 
+- Wie sieht die derzeitige Vorgehensweise beim Variant Calling eines neuen Patienten aus?
+- Wer sind die Auftraggeber des Variant Calling und welche Art von Ergebnis erhoffen sie sich genau?
+- Welche Tools werden für das Variant Calling eingesetzt?
+- Für wie viele Fälle gibt es kein abschließendes Ergebnis?
+- Was passiert mit diesen Fällen (z.B. zusätzliche Analyse mit PacBio am MPI)?
+- Was sind die Probleme und Schwächen der momentanen Variant Calling-Prozedur?
+- Was sind die Stärken der momentanen Variant Calling-Prozedur?
+- Welche Varianten (SNPs, Indels, CNVs, SVs) werden besonders gut gefunden und welche nicht?
+- Wie sehen die Input Daten aus (Datentypen, Coverage)?
+- Welche Dateiformate für die Eingabe und Ausgabe werden benutzt? 
