@@ -7,4 +7,4 @@
 - Was sind die Stärken der momentanen Variant Calling-Prozedur?
 - Welche Varianten (SNPs, Indels, CNVs, SVs) werden besonders gut gefunden und welche nicht?
 - Wie sehen die Input Daten aus (Datentypen, Coverage)?
-- Welche Dateiformate für die Eingabe und Ausgabe werden benutzt? 
+- Welche Dateiformate für die Eingabe und Ausgabe werden benutzt? ( Formate für Zwischenstationen?)
