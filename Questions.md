@@ -7,3 +7,4 @@
 - Welche SVs findet ihr besonders gut und welche wahrscheinlich gar nicht?
 
 - Wie sehen eure Input Daten aus? Wie hoch ist die Coverage der short und der eventuellen long reads?
+- Welche Dateiformate benutzt ihr / wollt ihr haben? 
