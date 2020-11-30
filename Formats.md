@@ -61,18 +61,28 @@ VCF to GFF: http://seqanswers.com/forums/showthread.php?t=9796&highlight=gff+vcf
 
 
 *The VCF specification is no longer maintained by the 1000 Genomes Project. The group leading the management and expansion of the format is the Global Alliance for Genomics and Health (GA4GH) Large Scale Genomics Work Stream file format team[7], http://ga4gh.org/#/fileformats-team (Wikipedia).
-Format specification:
+
+### Format specification:
+
 VCF & BCF: https://samtools.github.io/hts-specs/VCFv4.3.pdf & https://en.wikipedia.org/wiki/Variant_Call_Format & http://vcftools.sourceforge.net/VCF-poster.pdf
+
 Review for all GFF and GTF formats: https://github.com/NBISweden/GAAS/blob/master/annotation/knowledge/gxf.md -> https://github.com/NBISweden/GAAS/blob/master/annotation/knowledge/gxf.md#main-points-and-differences-between-gff-formats
 & https://github.com/NBISweden/GAAS/blob/master/annotation/knowledge/gxf.md#main-points-and-differences-between-gtf-formats
+
 GFF: https://www.ensembl.org/info/website/upload/gff.html
+
 GFF2: http://gmod.org/wiki/GFF2
+
 GFF3: http://gmod.org/wiki/GFF3 & https://en.wikipedia.org/wiki/General_feature_format
+
 BED: https://m.ensembl.org/info/website/upload/bed.html
 
-Probably desired format conversions:
-VCF to GFF: http://seqanswers.com/forums/showthread.php?t=9796&highlight=gff+vcf%3C/a
-GFF to BED: https://bedops.readthedocs.io/en/latest/content/reference/file-management/conversion/gff2bed.html
-GTF to GFF: http://seqanswers.com/forums/showthread.php?t=8321
-BAM, GFF, GTF, GVF, PSL, RepeatMasker annotation output (OUT), SAM, VCF and WIG to BED: https://bedops.readthedocs.io/en/latest/content/reference/file-management/conversion/convert2bed.html
+### Probably desired format conversions:
 
+VCF to GFF: http://seqanswers.com/forums/showthread.php?t=9796&highlight=gff+vcf%3C/a
+
+GFF to BED: https://bedops.readthedocs.io/en/latest/content/reference/file-management/conversion/gff2bed.html
+
+GTF to GFF: http://seqanswers.com/forums/showthread.php?t=8321
+
+BAM, GFF, GTF, GVF, PSL, RepeatMasker annotation output (OUT), SAM, VCF and WIG to BED: https://bedops.readthedocs.io/en/latest/content/reference/file-management/conversion/convert2bed.html
