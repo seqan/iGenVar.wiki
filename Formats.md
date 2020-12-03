@@ -6,6 +6,9 @@
 | Region of reference_sequences(s)| x          | x            | x                | x            | x               |
 | Annotation data         | variants           | feature      | feature          | feature      | Regions (less than gff) |
 | Is File Seekable        | Yes                | No Use Case? | No Use Case?     | No Use Case? | No Use Case?    |
+--------------------------
+
+|                         |     VCF & BCF      |     GFF      |   GFF2 & GTF*    |    GFF3      |       BED       |
 |-------------------------|--------------------|--------------|------------------|--------------|-----------------|
 | Specific Header / Metainformation| x         | no header    | no header        |              | No header       |
 | Header line             | x                  |              |                  |              | no              |
