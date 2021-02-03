@@ -74,26 +74,31 @@ Zum Thema Formate:
 ## 03.02.2021
 Meeting mit Birte Kehr
 
-Long Reads Hifi und Nanopoore, weniger PacBio?
+Long Read Technologien: PacBio CLR (high error rate), PacBio Hifi (low error rate), Oxford Nanopore (high error rate); PacBio HiFi wird PacBio CLR in absehbarer Zukunft ersetzen
 
-Im Klinikalltag sind Long Reads momentan noch kein Thema.
-Es existieren eher Trio Daten als Long Reads zu einem Patienten.
-Wäre allerdings ein Tool verfügbar, dass alles kann (d.h. SNP, SV, CNV, Genotyping) dann könnte sich dadurch auch die Verwendung von Long Reads integrieren.
-Größte Problematiken: Das einlesen der Daten dauert. D.h. muss man mehrere Tools verwenden für die Analyse von Patientendaten, gibt es einen enormen Zeitverbrauch. Würde ein Tool dies zusammenfassen und die BAM files auch nur einmal einlesen, wäre dies ein Gewinn.
+Im Klinikalltag sind Long Reads momentan noch kein Thema. Es existieren eher Trio Daten als Long Reads zu einem Patienten.
+Wäre allerdings ein Tool verfügbar, das mit short und long reads arbeiten kann, dann würde das auch die Verwendung von Long Reads erleichtern.
+Herausforderung IO Load: Das Lesen der Daten dauert. Bei der Verwendung mehrerer Tools (z.B. für SNPs, Indels, SVs) muss BAM-File mehrmals gelesen werden was Server und Netzwerk auslastet/überlastet (vor allem bei Kohorten aus >10k Samples) -> Würde ein Tool mehrere andere Tools zusammenfassen und die BAM files auch nur einmal einlesen, wäre dies ein Gewinn.
+
+Possible selling points of our caller:
+- Kombination von short und long reads führt zu (hoffentlich) besseren Ergebnissen
+- Flexible Kombination verschiedener Module für verschiedene Anwendungsfälle und Input-Daten
+- Benutzerfreundlichkeit
+- Good software engineering, good test coverage, long-time support
+- In Zukunft: Ein Tool für SNPs, Indels und SVs statt mehrerer verschiedener Tools
+- In Zukunft: weniger IO durch einmaliges Lesen der Daten
 
 Ohne Genotyping sind die Daten für den Klinikalltag nicht gut genug. Das Genotyping ist wichtiger als genauere Breakpoints. Im Forschungsalltag sind Breakpoints interessanter.
 
-GATK hat ein Format entwickelt: GVCF
+Format zur Reduktion von Sequenzierdaten auf für Variant Calling wesentliche Informationen: GVCF
 
-Um unser Tool zu vergleichen besser auf Genotype quality setzen (basiert auf einer Genotype likelihood, die von einem Alignmentscore berechnet wird).
-Transmission Rate 50%...
-Dazu PopIns, PopDel Methoden ansehen.
+Zur Evaluation des Genotyping muss Genotyping Performance berechnet werden: Filtern der Calls basierend auf Genotype quality (basiert bei PopDel/PopIns auf einer Genotype likelihood, die mittels Alignmentscore berechnet wird) -> dann Berechnung von Mendelian concordance (so klein wie möglich) und Transmission rate (so nah an 50% wie möglich). Dazu Methodenteil von [PopIns](https://doi.org/10.1093/bioinformatics/btv273) und [PopDel](https://doi.org/10.1038/s41467-020-20850-5) ansehen.
 
 SNP Calling: GATK, Graphtyper, DeepVariant (Google)
 
 SVirl wurde nicht weiterentwickelt, könnte noch kommen, aber unwahrscheinlich. Gerne in iGenVar einfließen lassen.
 
-Ein guter SV Caller muss einen guten Aligner benutzen, da von dem Alignment das meiste abhängt. Neue Aligner: Dragon.
+Beim SV-Calling wird die meiste Arbeit vom Read Aligner verrichtet. Fehler im Calling entstehen meist durch Fehler im Alignment, Birte erwähnte einen neuen Aligner namens Dragon.
 
 ### ToDos:
 - Modularisierung von dem was wir haben -> Schnittstellen festlegen, wie sehen die Daten an den Schnittstellen aus?
