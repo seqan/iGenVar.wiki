@@ -70,3 +70,33 @@ Zum Thema Formate:
 - [ ] Fragen für diese Meetings vorbereiten
 - [ ] Das Clustering von Vaquita nachlesen und vergleichen.
 - [ ] Workflow grafisch darstellen, zb mit draw io
+
+## 03.02.2021
+Meeting mit Birte Kehr
+
+Long Reads Hifi und Nanopoore, weniger PacBio?
+
+Im Klinikalltag sind Long Reads momentan noch kein Thema.
+Es existieren eher Trio Daten als Long Reads zu einem Patienten.
+Wäre allerdings ein Tool verfügbar, dass alles kann (d.h. SNP, SV, CNV, Genotyping) dann könnte sich dadurch auch die Verwendung von Long Reads integrieren.
+Größte Problematiken: Das einlesen der Daten dauert. D.h. muss man mehrere Tools verwenden für die Analyse von Patientendaten, gibt es einen enormen Zeitverbrauch. Würde ein Tool dies zusammenfassen und die BAM files auch nur einmal einlesen, wäre dies ein Gewinn.
+
+Ohne Genotyping sind die Daten für den Klinikalltag nicht gut genug. Das Genotyping ist wichtiger als genauere Breakpoints. Im Forschungsalltag sind Breakpoints interessanter.
+
+GATK hat ein Format entwickelt: GVCF
+
+Um unser Tool zu vergleichen besser auf Genotype quality setzen (basiert auf einer Genotype likelihood, die von einem Alignmentscore berechnet wird).
+Transmission Rate 50%...
+Dazu PopIns, PopDel Methoden ansehen.
+
+SNP Calling: GATK, Graphtyper, DeepVariant (Google)
+
+SVirl wurde nicht weiterentwickelt, könnte noch kommen, aber unwahrscheinlich. Gerne in iGenVar einfließen lassen.
+
+Ein guter SV Caller muss einen guten Aligner benutzen, da von dem Alignment das meiste abhängt. Neue Aligner: Dragon.
+
+### ToDos:
+- Modularisierung von dem was wir haben -> Schnittstellen festlegen, wie sehen die Daten an den Schnittstellen aus?
+- Vaquita einbauen (möglichst modular), Josh fragen was schon SeqAn3 unterstützt.
+- Clustering einbauen
+- Benchmarking einbauen
