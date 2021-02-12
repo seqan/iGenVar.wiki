@@ -105,3 +105,19 @@ Beim SV-Calling wird die meiste Arbeit vom Read Aligner verrichtet. Fehler im Ca
 - Vaquita einbauen (möglichst modular), Josh fragen was schon SeqAn3 unterstützt.
 - Clustering einbauen
 - Benchmarking einbauen
+
+## 12.02.2021
+Meeting mit Knut
+
+Reihenfolge der Projektteile
+- Modularisierung
+- Benchmarking
+- add Vaquita-LR
+- add SVIM
+- add SViper
+-> iGenVar-LR, Paper, 1/2 Diss Lydia
+
+Weiteres ohne Reihenfolge:
+- GATK
+- SVirl
+- CNV?
