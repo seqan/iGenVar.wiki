@@ -8,3 +8,6 @@ This is a much discussed problem. You can read more about it [here (exceptionshu
 
 # Doxygen Commands
 https://www.doxygen.nl/manual/commands.html
+
+# Coding Style
+- Structs and classes should start with a capital letter.
