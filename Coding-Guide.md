@@ -11,3 +11,6 @@ https://www.doxygen.nl/manual/commands.html
 
 # Coding Style
 - Structs and classes should start with a capital letter.
+
+# Commit Style
+- We follow the rules of seqan: https://docs.seqan.de/seqan/3-master-user/about_contributing.html
