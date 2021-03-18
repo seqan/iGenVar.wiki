@@ -11,6 +11,40 @@ https://www.doxygen.nl/manual/commands.html
 
 # Coding Style
 - Structs and classes should start with a capital letter.
-
+```cpp
+class EnumValidator { ... }
+struct AlignedSegment { ... }
+enum BamFlags { ... }
+```
+- How to comment a function.
+We comment functions only in hpp files and keep the code in the associated cpp files. Parameter descriptions always start with a `-` and a lowercase letter and end without a dot.
+```cpp
+/*! \brief Short function description.
+ * 
+ * /tparam something_type - description
+ *
+ * /param name     - description
+ * /param name2    - description
+ * /param namelang - description
+ * /param na       - description
+ * 
+ * /return description
+ *
+ * /details A longer desctiption goes here.
+ */
+template <typename something_type>
+out foo(name, name2, namelang, na) { ... }
+```
+- If it is a `void` function, we add in and out to the parameters.
+```cpp
+/*! \brief Short function description.
+ * 
+ * /param[in] name          - description
+ * /param[in] name2         - description
+ * /param[in, out] namelang - description
+ * /param[in, out] na       - description
+ */
+void faa(const name, const name2, & namelang, & na) { ... }
+```
 # Commit Style
 - We follow the rules of seqan: https://docs.seqan.de/seqan/3-master-user/about_contributing.html
