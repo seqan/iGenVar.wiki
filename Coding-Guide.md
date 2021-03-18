@@ -46,5 +46,9 @@ out foo(name, name2, namelang, na) { ... }
  */
 void faa(const name, const name2, & namelang, & na) { ... }
 ```
+- Use `const` where possible and always align it on the left.
+```cpp
+const variable_type variable_name
+```
 # Commit Style
 - We follow the rules of seqan: https://docs.seqan.de/seqan/3-master-user/about_contributing.html
