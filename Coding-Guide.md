@@ -39,8 +39,8 @@ out foo(name, name2, namelang, na) { ... }
 ```cpp
 /*! \brief Short function description.
  * 
- * /param[in] name          - description
- * /param[in] name2         - description
+ * /param[in]      name     - description
+ * /param[in]      name2    - description
  * /param[in, out] namelang - description
  * /param[in, out] na       - description
  */
