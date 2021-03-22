@@ -10,13 +10,16 @@ This is a much discussed problem. You can read more about it [here (exceptionshu
 https://www.doxygen.nl/manual/commands.html
 
 # Coding Style
-- Structs and classes should start with a capital letter.
+
+## Structs, Classes and Enums
+Structs and classes should start with a capital letter.
 ```cpp
 class EnumValidator { ... }
 struct AlignedSegment { ... }
 enum BamFlags { ... }
 ```
-- How to comment a function.
+
+## Comments (for Doxygen)
 We comment functions only in hpp files and keep the code in the associated cpp files. Parameter descriptions always start with a `-` and a lowercase letter and end without a dot.
 ```cpp
 /*! \brief Short function description.
@@ -46,9 +49,78 @@ out foo(name, name2, namelang, na) { ... }
  */
 void faa(const name, const name2, & namelang, & na) { ... }
 ```
-- Use `const` where possible and always align it on the left.
+
+## Variables
+We follow the seqan rules (https://github.com/seqan/seqan3/wiki/General-formatting#variable):
+
+General:
+  * for all types that are not builtin arithmetic types, use brace initialization if at all possible (not `()` or `=`
+  * initialise all variables upon declaration, unless you really know what you are doing (if in doubt, initialise with empty `{}`)
+
+```c++
+// brace-initialize, don't use =
+int i{7};
+int & k{i};
+float f{4.5};
+
+// assignment
+i = 8;
+f = 3.4;
+
+// loops
+for (size_t j = 0; j < i; ++j)
+    std::cout << j << '\n';
+
+// linebreaks and alignment for readability
+// in this case add braces, even for one-line body
+for (size_t j = 0;
+     (j < i) && some_very_long_condition_or_call();
+     ++j)
+{
+    std::cout << j << '\n';
+}
+
+// always balance braces
+if (i < 7)
+{
+    i = 21; // just one line
+}
+else
+{
+   i = 9;
+   f = 13.3;
+}
+
+// tiny lambda may go in one line
+auto f = [] (int & i) { ++i; }; 
+
+// long lambda must not
+std::for_each(v.begin(), v.end(), [] (int & i)
+{
+    i += 17;
+    // ...
+});
+
+```
+
+### `const`-ness:
+  * when possible, make variable `constexpr` or `const` (in that order)
+  * always use "east-const", i.e. put `const` on the right of the type that is modified; see http://slashslash.info/eastconst/ for more infos
+  * if a variable is `constexpr`, put the `constexpr` on the left of the type (west-constexpr)
+
+### Global variables:
+  * should be `inline` **and** `constexpr`
+
 ```cpp
-const variable_type variable_name
+variable_type const variable_name;
+
+inline constexpr variable_type variable_name = something;
+
+// small function, readable
+inline void my_free_function(int const i, float const f)
+{
+    // ...
+}
 ```
 # Commit Style
 - We follow the rules of seqan: https://docs.seqan.de/seqan/3-master-user/about_contributing.html
