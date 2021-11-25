@@ -1,3 +1,5 @@
+# [VCF Format](VCF-format)
+
 # Annotation I/O
 
 |                         |     VCF & BCF      |     GFF      |   GFF2 & GTF*    |    GFF3      |       BED       |
