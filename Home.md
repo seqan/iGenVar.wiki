@@ -8,6 +8,8 @@ David Heller in the Vingron lab of the MPI-MG and Tim White in the Kehr lab at B
 For this goal, Lydia Buntrock and David Heller are working on a new tool (iGenVar) that will combine these and other tools. Below is a workflow of what iGenvar looks like:
 ![workflow](https://github.com/seqan/iGenVar/blob/master/doc/iGenVar_Workflow.png)
 
+We defined our default parameters by several benchmarks: https://github.com/seqan/iGenVar/pull/207.
+
  * [[wish list|Wish List]]
 
  * [[iGenVar Meetings - Summary / memory log|IGenVar Meetings]]
