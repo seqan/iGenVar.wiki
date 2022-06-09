@@ -9,6 +9,7 @@ For this goal, Lydia Buntrock and David Heller are working on a new tool (iGenVa
 ![workflow](https://github.com/seqan/iGenVar/blob/master/doc/iGenVar_Workflow.png)
 
 We defined our default parameters by several benchmarks: https://github.com/seqan/iGenVar/pull/207.
+Our first results of enhancing short read sets with some long reads: https://github.com/seqan/iGenVar/pull/209.
 
  * [[wish list|Wish List]]
 
