@@ -10,7 +10,7 @@ For this goal, Lydia Buntrock and David Heller are working on a new tool (iGenVa
 
 We defined our default [[parameters|Parameters]] by several benchmarks: https://github.com/seqan/iGenVar/pull/207.
 
-Our first results of enhancing short read sets with some long reads: https://github.com/seqan/iGenVar/pull/209.
+Our first results of [[enhancing short read sets|Long read enhancement]] with some long reads: https://github.com/seqan/iGenVar/pull/209.
 
 [[Caller comparison|Caller comparison]]
 
