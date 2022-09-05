@@ -9,5 +9,6 @@ Short read comparison
 Illumina Paired End | Illumina Mate Pair
 :------------------:|:-----------------:
 ![short_read-Illumina_Paired_End-results all](https://user-images.githubusercontent.com/5746285/179403462-ded47eb4-cea4-4bd8-9b00-b626c40afcdc.png) | ![short_read-Illumina_Mate_Pair-results all](https://user-images.githubusercontent.com/5746285/179403459-6d73f044-3cd0-4296-90cb-a80000860be0.png)
+![Illumina_Paired_End_results all](https://user-images.githubusercontent.com/5746285/188443371-31c90053-d49f-4926-b4d0-70ea77d2f1b5.png) | ![Illumina_Mate_Pair_results all](https://user-images.githubusercontent.com/5746285/188443428-9dc0001c-96dd-400e-b63f-9687ca75dab0.png)
 
 
